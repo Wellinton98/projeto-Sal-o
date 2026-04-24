@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salão Aline Tranças - Beleza & Estilo</title>
+  <style>
+    /* Reset & Base */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; line-height: 1.6; color: #333; scroll-behavior: smooth; }
+    a { text-decoration: none; color: inherit; }
+    ul { list-style: none; }
+
+    /* Header */
+    header { background: #111; color: #fff; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+    .logo { font-size: 1.5rem; font-weight: 700; color: #d4af37; letter-spacing: 1px; }
+    nav ul { display: flex; gap: 1.5rem; }
+    nav a { font-weight: 500; transition: color 0.3s; }
+    nav a:hover { color: #d4af37; }
+
+    /* Hero */
+    .hero { 
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1920&q=80'); 
+      background-size: cover; background-position: center; height: 85vh; 
+      display: flex; flex-direction: column; justify-content: center; align-items: center; 
+      text-align: center; color: #fff; padding: 0 1rem; 
+    }
+    .hero h1 { font-size: 3rem; margin-bottom: 1rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+    .hero p { font-size: 1.2rem; margin-bottom: 2rem; max-width: 650px; }
+    .btn { background: #d4af37; color: #111; padding: 0.9rem 2.2rem; border-radius: 30px; font-weight: 700; transition: all 0.3s; display: inline-block; }
+    .btn:hover { background: #c19a2a; transform: translateY(-2px); box-shadow: 0 4px 12px rgba(212,175,55,0.4); }
+
+    /* Services */
+    .services { padding: 5rem 5%; text-align: center; background: #f8f9fa; }
+    .section-title { font-size: 2.2rem; margin-bottom: 2.5rem; color: #111; position: relative; display: inline-block; }
+    .section-title::after { content: ''; display: block; width: 60px; height: 3px; background: #d4af37; margin: 0.5rem auto 0; }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; max-width: 1200px; margin: 0 auto; }
+    .service-card { background: #fff; padding: 2.5rem 1.5rem; border-radius: 12px; box-shadow: 0 6px 15px rgba(0,0,0,0.08); transition: transform 0.3s; }
+    .service-card:hover { transform: translateY(-5px); }
+    .service-card h3 { margin: 1rem 0 0.5rem; color: #111; font-size: 1.3rem; }
+    .service-card .icon { font-size: 2.5rem; }
+
+    /* About */
+    .about { padding: 5rem 5%; display: flex; flex-wrap: wrap; align-items: center; gap: 3rem; max-width: 1200px; margin: 0 auto; }
+    .about-img { flex: 1; min-width: 300px; }
+    .about-img img { width: 100%; border-radius: 12px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); }
+    .about-text { flex: 1; min-width: 300px; }
+    .about-text h2 { font-size: 2.2rem; margin-bottom: 1rem; color: #111; }
+    .about-text p { margin-bottom: 1rem; color: #555; }
+
+    /* Contact */
+    .contact { padding: 5rem 5%; background: #111; color: #fff; text-align: center; }
+    .contact-info { display: flex; flex-wrap: wrap; justify-content: center; gap: 2rem; margin: 2rem 0; font-size: 1.1rem; }
+    .contact-item { background: rgba(255,255,255,0.05); padding: 1rem 1.5rem; border-radius: 8px; }
+
+    /* Footer */
+    footer { text-align: center; padding: 1.5rem; background: #0a0a0a; color: #888; font-size: 0.9rem; border-top: 1px solid #222; }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 2rem; }
+      nav ul { gap: 1rem; font-size: 0.95rem; }
+      .about { flex-direction: column; }
+      .contact-info { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">✨ Aline Tranças </div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="inicio" class="hero">
+    <h1>Realce Sua Beleza Natural</h1>
+    <p>Cortes modernos, coloração expert e tratamentos exclusivos para você se sentir incrível todos os dias.</p>
+    <a href="#contato" class="btn">Agende Agora</a>
+  </section>
+
+  <section id="servicos" class="services">
+    <h2 class="section-title">Nossos Serviços</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="icon">💇‍♀️</div>
+        <h3>Corte & Styling</h3>
+        <p>Cortes personalizados para todos os tipos de cabelo, com acabamento perfeito e dicas de manutenção.</p>
+        <p>Tranças de todos os estilos e formatos.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">🎨</div>
+        <h3>Coloração & Mechas</h3>
+        <p>Técnicas modernas como balayage, ombré e coloração global com produtos de alta performance.</p>
+      </div>
+      <div class="service-card">
+        <div class="icon">✨</div>
+        <h3>Tratamentos Capilares</h3>
+        <p>Hidratação profunda, cauterização e reconstrução para cabelos saudáveis, brilhantes e fortes.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="about">
+    <div class="about-img">
+      <img src="" alt="Interior do salão">
+    </div>
+    <div class="about-text">
+      <h2>Sobre Nós</h2>
+      <p>Há mais de 6 anos, o Salão Aline Tranças é referência em beleza e bem-estar. Nossa equipe é formada por profissionais apaixonados por transformar estilos e elevar a autoestima.</p>
+      <p>Utilizamos apenas produtos de alta qualidade, técnicas atualizadas e um ambiente acolhedor para que sua experiência seja única do início ao fim.</p>
+    </div>
+  </section>
+
+  <section id="contato" class="contact">
+    <h2 class="section-title" style="color:#fff; border-bottom:none;">Entre em Contato</h2>
+    <div class="contact-info">
+      <div class="contact-item">📍 Rua Albertina Tambose, 155 - Centro</div>
+      <div class="contact-item">📞 (91) 81689270</div>
+      <div class="contact-item">📧 contato@alinetranças.com</div>
+      <div class="contact-item">🕒 Seg-Sáb: 9h às 20h</div>
+    </div>
+    <a href="https://wa.me/5511987654321" class="btn">Fale pelo WhatsApp</a>
+  </section>
+
+  <footer>
+    &copy; 2026 Salão Aline Tranças. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
